@@ -23,7 +23,7 @@ export default async function WhatsOnPage() {
         uppercase
         backHref="/"
         description="From seasonal celebrations and new menus to special events and more, discover what’s on at HAZ."
-        image={imageSlot("What's On at HAZ", "/images/haz-whats-on-hero.webp")}
+        image={imageSlot("What's On at HAZ", "/images/haz-mezze-spread.webp")}
       />
       <EventBrowser events={events} />
       <FloatingReserve />

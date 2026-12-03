@@ -24,6 +24,17 @@ const highlights = (slug: string): MenuHighlight[] => [
   },
 ];
 
+/** Plantation Place's own highlights (client round, Dec 2026): dish names only, no descriptions. */
+const plantationHighlights: MenuHighlight[] = [
+  ["Lamb Chops", "lamb-chops"],
+  ["Sautéed Prawns", "sauteed-prawns"],
+  ["Moussaka", "moussaka"],
+  ["Lambs Liver", "lambs-liver"],
+].map(([name, file]) => ({
+  name,
+  image: imageSlot(`Plantation Place highlight: ${name}`, `/images/highlights/plantation-place/${file}.webp`),
+}));
+
 const GALLERY = ["photo-14", "photo-19", "photo-20", "photo-28", "photo-29", "photo-46"];
 const GROUP_DINING_IMAGES: Record<string, string[]> = {
   "premier-place": ["/images/haz-group-premier-1.webp", "/images/haz-group-premier-2.webp"],
@@ -127,7 +138,7 @@ export const locations: Location[] = [
     ],
     hours: weekHours,
     openingTimes: weekHours,
-    highlights: highlights("Plantation Place"),
+    highlights: plantationHighlights,
     gallery: gallery("Plantation Place"),
     groupDining: {
       description:
