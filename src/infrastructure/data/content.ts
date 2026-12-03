@@ -16,7 +16,7 @@ export const siteContent: SiteContent = {
       body: "Gather around the table and celebrate Christmas the HAZ way. Choose from two festive menus, featuring 5 or 8 starters selected by our Chef to share, followed by your choice of main course and dessert. Festive menus from £54 per person. Book your Christmas celebration at HAZ.",
       ctaLabel: "Book your Christmas celebration",
       href: "/book",
-      image: imageSlot("HAZ festive celebration", "/images/haz-home-christmas.webp"),
+      image: imageSlot("HAZ festive celebration", "/images/haz-mezze-spread.webp"),
     },
     {
       eyebrow: "Our Must-Try Set Lunch Menu",
@@ -24,7 +24,7 @@ export const siteContent: SiteContent = {
       body: "Mediterranean flavours, made for lunchtime. Start with a choice of favourites including Tabbouleh, Babaganoush or Hummus, followed by a main such as Flatbread with minced beef and vegetables, Chicken Tagine or Vegetable Moussaka. Perfect for a quick business lunch, a relaxed afternoon or simply a midweek treat in the heart of London. 2 courses for £19.50 per person.",
       ctaLabel: "Discover the lunch menu",
       href: "/menu",
-      image: imageSlot("HAZ set lunch menu", "/images/haz-home-lunch.webp"),
+      image: imageSlot("HAZ set lunch menu", "/images/haz-home-lunch-platter.webp", "50% 60%"),
     },
   ],
   story: {

@@ -7,7 +7,8 @@ export interface OpeningHours {
 
 export interface MenuHighlight {
   name: string;
-  description: string;
+  /** Optional: some locations show the dish name only. */
+  description?: string;
   image: ImageSlot;
 }
 

@@ -132,7 +132,7 @@ export function MenuHighlights({ location }: { location: Location }) {
                 <Photo slot={h.image} sizes="(min-width: 1024px) 23vw, 70vw" />
               </div>
               <h3 className="mt-4 text-sm font-medium tracking-wide">{h.name}</h3>
-              <p className="mt-1 text-xs leading-relaxed text-haz-espresso/70">{h.description}</p>
+              {h.description && <p className="mt-1 text-xs leading-relaxed text-haz-espresso/70">{h.description}</p>}
             </article>
           ))}
         </Carousel>

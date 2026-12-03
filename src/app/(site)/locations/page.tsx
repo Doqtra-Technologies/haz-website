@@ -32,17 +32,7 @@ export default async function LocationsPage() {
         </Container>
       </section>
 
-      <section className="bg-haz-porcelain py-12 text-haz-espresso">
-        <Container>
-          <p className="mx-auto max-w-3xl text-center text-xl font-extrabold uppercase leading-snug tracking-tight text-haz-terracotta sm:text-2xl">
-            EVERY HAZ HAS ITS OWN CHARACTER. FROM THE SETTING TO THE ATMOSPHERE,
-            EACH RESTAURANT BRINGS A DISTINCT EXPERIENCE — UNITED BY MEDITERRANEAN
-            FLAVOURS, WARM HOSPITALITY AND A LOVE OF BRINGING PEOPLE TOGETHER.
-          </p>
-        </Container>
-      </section>
-
-      <section className="bg-haz-porcelain pb-20 text-haz-espresso">
+      <section className="bg-haz-porcelain pb-20 pt-12 text-haz-espresso">
         <Container>
           <LocationBrowser locations={locations} />
         </Container>
