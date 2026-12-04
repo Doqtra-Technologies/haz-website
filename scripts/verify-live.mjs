@@ -27,17 +27,23 @@ const PAGES = [
     ["locations/finsbury-square/cover-01", "locations/finsbury-square/interior-0", "finsburysquare@hazrestaurant.co.uk"],
     OLD_FINSBURY,
   ],
-  // Dec 2026 round: Halloween removed, new photography, Plantation Place highlights, copy updates.
-  ["/", ["haz-mezze-spread", "haz-home-lunch-platter"], ["haz-home-lunch.webp"]],
+  // Dec 2026 round: Halloween removed, new photography, unified highlights, copy updates.
+  ["/", ["haz-dining-spread", "haz-mezze-spread", "haz-home-lunch-platter"], ["haz-home-hero", "haz-home-lunch.webp"]],
   ["/whats-on", ["haz-mezze-spread", "haz-festive-table", "haz-set-lunch-spread"], ["Halloween", "haz-event-festive", "haz-event-lunch"]],
   ["/locations", [], ["EVERY HAZ HAS ITS OWN CHARACTER"]],
-  [
-    "/locations/plantation-place",
+  ...[
+    "plantation-place",
+    "premier-place",
+    "bishopsgate",
+    "st-pauls",
+    "finsbury-square",
+  ].map((slug) => [
+    `/locations/${slug}`,
     ["Lamb Chops", "Sautéed Prawns", "Moussaka", "Lambs Liver", "highlights/plantation-place/"],
     ["Begendi Kebab", "Heritage tomatoes"],
-  ],
-  ["/whats-on/festive-season-at-haz", ["haz-festive-table", "Make this Christmas one to remember"], ["£54", "Mixed Grill"]],
-  ["/whats-on/set-lunch-menu", ["haz-set-lunch-spread", "Finish with a delicious dessert"], ["£26", "£47.50"]],
+  ]),
+  ["/whats-on/festive-season-at-haz", ["haz-dining-spread", "haz-festive-table", "Make this Christmas one to remember"], ["haz-home-christmas", "£54", "Mixed Grill"]],
+  ["/whats-on/set-lunch-menu", ["haz-dining-spread", "haz-set-lunch-spread", "Finish with a delicious dessert"], ["haz-whats-on-hero", "£26", "£47.50"]],
   ["/blog", ["haz-festive-table"], ["photo-29"]],
 ];
 const ASSET_DIRS = ["brand", "images/locations/finsbury-square", "images/highlights/plantation-place"];

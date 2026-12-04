@@ -9,7 +9,7 @@ export const events: EventItem[] = [
     categoryLabel: "Festive",
     recurring: false,
     image: imageSlot("HAZ festive season", "/images/haz-festive-table.webp"),
-    bannerImage: imageSlot("Christmas celebrations at HAZ", "/images/haz-home-christmas.webp"),
+    bannerImage: imageSlot("Christmas celebrations at HAZ", "/images/haz-dining-spread.webp"),
     detailImage: imageSlot("HAZ festive season dining", "/images/haz-festive-table.webp"),
     summary: "Celebrate the magic of Christmas at HAZ, where festive traditions meet the rich flavours of the Mediterranean.",
     body: [
@@ -27,7 +27,7 @@ export const events: EventItem[] = [
     categoryLabel: "Menus",
     recurring: false,
     image: imageSlot("HAZ lunch menu", "/images/haz-set-lunch-spread.webp"),
-    bannerImage: imageSlot("Dining at HAZ", "/images/haz-whats-on-hero.webp"),
+    bannerImage: imageSlot("Dining at HAZ", "/images/haz-dining-spread.webp"),
     detailImage: imageSlot("HAZ set lunch selection", "/images/haz-set-lunch-spread.webp"),
     summary: "Great food, good company and unforgettable moments, all brought together at HAZ.",
     body: [

@@ -2,7 +2,7 @@ import { imageSlot } from "@/core/domain/entities/image";
 import { LogoImage } from "../layout/Logo";
 import { Photo } from "../ui/Photo";
 
-const hero = imageSlot("Home hero: HAZ dining room (full-bleed)", "/images/haz-home-hero.webp");
+const hero = imageSlot("Home hero: HAZ Mediterranean dining spread (full-bleed)", "/images/haz-dining-spread.webp");
 
 export function HomeHero() {
   return (
