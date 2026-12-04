@@ -45,6 +45,11 @@ const groupGallery = (slug: string) =>
   );
 
 const FINSBURY = "/images/locations/finsbury-square";
+const finsburyCard = imageSlot(
+  "Haz Finsbury Square dining room with copper pendant lights and neon script sign",
+  `${FINSBURY}/card-01.webp`,
+  "50% 55%",
+);
 const finsburyCover = imageSlot(
   "Haz Finsbury Square dining room with a long table under globe pendant lights",
   `${FINSBURY}/cover-01.webp`,
@@ -192,7 +197,7 @@ export const locations: Location[] = [
     email: "finsburysquare@hazrestaurant.co.uk",
     address: "The Alphabeta Building, 14 Finsbury Square, London, EC2A 1AH",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Haz+Finsbury+Square+The+Alphabeta+Building+14+Finsbury+Square+London+EC2A+1AH",
-    cardImage: finsburyCover,
+    cardImage: finsburyCard,
     heroImage: finsburyCover,
     interiorImage: finsburyInterior[0],
     headline: "HAZ Finsbury Square",
