@@ -1,39 +1,17 @@
 import { imageSlot } from "@/core/domain/entities/image";
 import type { Location, MenuHighlight } from "@/core/domain/entities/location";
 
-const highlights = (slug: string): MenuHighlight[] => [
-  {
-    name: "Begendi Kebab",
-    description: "Grilled lamb loin with fire roasted aubergine sauce",
-    image: imageSlot(`${slug} highlight: Begendi Kebab`, "/images/begendi-kebab.webp"),
-  },
-  {
-    name: "Burrata",
-    description: "Heritage tomatoes, basil leaves and olive oil",
-    image: imageSlot(`${slug} highlight: Burrata`, "/images/burrata.webp"),
-  },
-  {
-    name: "Smoked Salmon",
-    description: "Cucumber, tartar sauce, dill and salmon roe",
-    image: imageSlot(`${slug} highlight: Smoked Salmon`, "/images/smoked-salmon.webp"),
-  },
-  {
-    name: "Black Angus Sirloin",
-    description: "Australian Black Angus, peppercorn sauce, sautéed spiced potatoes",
-    image: imageSlot(`${slug} highlight: Black Angus Sirloin`, "/images/black-angus-sirloin.webp"),
-  },
-];
-
-/** Plantation Place's own highlights (client round, Dec 2026): dish names only, no descriptions. */
-const plantationHighlights: MenuHighlight[] = [
-  ["Lamb Chops", "lamb-chops"],
-  ["Sautéed Prawns", "sauteed-prawns"],
-  ["Moussaka", "moussaka"],
-  ["Lambs Liver", "lambs-liver"],
-].map(([name, file]) => ({
-  name,
-  image: imageSlot(`Plantation Place highlight: ${name}`, `/images/highlights/plantation-place/${file}.webp`),
-}));
+/** Shared menu highlights across all HAZ branches (client round, Dec 2026): dish names only, no descriptions. */
+const highlights = (slug: string): MenuHighlight[] =>
+  [
+    ["Lamb Chops", "lamb-chops"],
+    ["Sautéed Prawns", "sauteed-prawns"],
+    ["Moussaka", "moussaka"],
+    ["Lambs Liver", "lambs-liver"],
+  ].map(([name, file]) => ({
+    name,
+    image: imageSlot(`${slug} highlight: ${name}`, `/images/highlights/plantation-place/${file}.webp`),
+  }));
 
 const GALLERY = ["photo-14", "photo-19", "photo-20", "photo-28", "photo-29", "photo-46"];
 const GROUP_DINING_IMAGES: Record<string, string[]> = {
@@ -67,6 +45,11 @@ const groupGallery = (slug: string) =>
   );
 
 const FINSBURY = "/images/locations/finsbury-square";
+const finsburyCard = imageSlot(
+  "Haz Finsbury Square dining room with copper pendant lights and neon script sign",
+  `${FINSBURY}/card-01.webp`,
+  "50% 55%",
+);
 const finsburyCover = imageSlot(
   "Haz Finsbury Square dining room with a long table under globe pendant lights",
   `${FINSBURY}/cover-01.webp`,
@@ -138,7 +121,7 @@ export const locations: Location[] = [
     ],
     hours: weekHours,
     openingTimes: weekHours,
-    highlights: plantationHighlights,
+    highlights: highlights("Plantation Place"),
     gallery: gallery("Plantation Place"),
     groupDining: {
       description:
@@ -214,7 +197,7 @@ export const locations: Location[] = [
     email: "finsburysquare@hazrestaurant.co.uk",
     address: "The Alphabeta Building, 14 Finsbury Square, London, EC2A 1AH",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Haz+Finsbury+Square+The+Alphabeta+Building+14+Finsbury+Square+London+EC2A+1AH",
-    cardImage: finsburyCover,
+    cardImage: finsburyCard,
     heroImage: finsburyCover,
     interiorImage: finsburyInterior[0],
     headline: "HAZ Finsbury Square",
